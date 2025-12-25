@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# PyInstaller
+build/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Blender
+*.blend1
